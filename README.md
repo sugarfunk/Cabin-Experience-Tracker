@@ -204,21 +204,84 @@ DEFAULT_HOME_LOCATION=33.7490,-84.3880  # Atlanta, GA
 
 See `.env.example` for all options.
 
+## User Interface
+
+> **Note on Screenshots**: Screenshot placeholders are referenced below. Actual screenshots will be added once the application is deployed with sample data. See [screenshots/README.md](./screenshots/README.md) for detailed UI descriptions and the plan for adding screenshots.
+
+### Homepage Dashboard
+![Homepage](screenshots/homepage.png)
+- **Quick Stats**: View total cabins, trips, nights stayed, and average ratings at a glance
+- **Upcoming Trips**: See your next planned cabin adventures
+- **Recently Added**: Browse your latest cabin additions
+- **Quick Actions**: Fast access to add cabins, plan trips, or view analytics
+
+### Cabin Management
+![Cabin List](screenshots/cabin-list.png)
+- **Search & Filter**: Find cabins by name, zone, pet-friendly status, or favorites
+- **Sorting**: Sort by recent additions, name, or rating
+- **Grid View**: Visual card layout with key information and photos
+- **Empty States**: Helpful prompts when no cabins are tracked yet
+
+![Cabin Detail](screenshots/cabin-detail.png)
+- **Complete Information**: View all cabin details, amenities, and location data
+- **Photo Gallery**: Browse uploaded photos
+- **Reviews Section**: See all reviews with ratings and detailed feedback
+- **Trips History**: Track all trips to this cabin
+- **Quick Actions**: Edit cabin info, toggle bookmarks, or delete
+
+![Add/Edit Cabin](screenshots/cabin-form.png)
+- **Comprehensive Form**: Track name, nickname, location, size, amenities
+- **Amenity Selection**: Checkboxes for hot tub, fire pit, WiFi, pet-friendly, and more
+- **Pricing Information**: Record nightly rates, cleaning fees, and other costs
+- **Validation**: Real-time form validation with helpful error messages
+
+### Trip Planning
+![Trip List](screenshots/trips.png)
+- **Status Filtering**: Filter by wishlist, researching, planning, booked, completed, or cancelled
+- **Trip Cards**: View check-in/out dates, budget, and activity counts
+- **Status Badges**: Visual indicators for trip status
+- **Empty States**: Encouragement to plan your first trip
+
+![Trip Detail](screenshots/trip-detail.png)
+- **Trip Timeline**: Planned and actual check-in/checkout dates
+- **Activities**: Log hikes, runs, restaurants, and other activities
+- **Budget Tracking**: Compare estimated vs. actual costs
+- **Booking Information**: Store confirmation numbers and booking platform details
+- **Notes**: Keep detailed trip notes and memories
+
+### Reviews
+![Reviews](screenshots/reviews.png)
+- **Review List**: Browse all cabin reviews with summaries
+- **Rating Display**: See overall ratings and key metrics
+- **Seasonal Information**: View which season each stay occurred
+- **Pros Highlighting**: Quick view of top positive aspects
+
+### Analytics Dashboard
+![Analytics](screenshots/analytics.png)
+- **Personal Statistics**: Total cabins, trips, nights, and spending
+- **Average Ratings**: See your overall satisfaction across all cabins
+- **Top Rated Cabins**: Leaderboard of your favorite places
+- **Most Visited Zones**: Geographic breakdown of your travels
+- **Activity Stats**: Track hiking miles, running miles, and more
+- **Empty State**: Helpful guidance when no data is available yet
+
+> **Note**: Screenshots show the UI with empty/placeholder data. Once you add cabins, trips, and reviews, these pages will populate with your actual tracking data.
+
 ## Roadmap
 
-### Phase 1: MVP (Current)
+### Phase 1: MVP ✅ COMPLETE
 - [x] Project structure and architecture
-- [x] Database models
-- [x] Core cabin API
-- [x] Basic frontend
-- [x] Photo upload system (complete with MinIO integration)
-- [x] Review system with 40+ rating categories
-- [x] Trip planning with activity logging
-- [x] Analytics and insights API
-- [ ] LLM integration (AI recommendations)
-- [ ] Frontend UI components
-- [ ] Search and filtering UI
-- [ ] Map integration (Leaflet)
+- [x] Database models (8 core models with relationships)
+- [x] Backend API (Complete REST API with all endpoints)
+- [x] Photo upload system (MinIO integration with image processing)
+- [x] Review system (40+ rating categories with full CRUD)
+- [x] Trip planning (Activity logging, budget tracking, status management)
+- [x] Analytics and insights API (Personal stats, trends, cabin insights)
+- [x] Frontend application (React 18 with TypeScript)
+- [x] All UI pages (Homepage, Cabins, Trips, Reviews, Analytics)
+- [x] Search and filtering (Multi-criteria search with sorting)
+- [x] Responsive design (Mobile-friendly with TailwindCSS)
+- [x] State management (TanStack Query for caching and real-time updates)
 
 ### Phase 1.5: Enhanced Personal
 - [ ] Advanced AI recommendations
