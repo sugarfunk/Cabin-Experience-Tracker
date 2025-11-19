@@ -211,13 +211,14 @@ See `.env.example` for all options.
 - [x] Database models
 - [x] Core cabin API
 - [x] Basic frontend
-- [ ] Photo upload system
-- [ ] Review system with ratings
-- [ ] Trip planning
-- [ ] Analytics dashboard
-- [ ] LLM integration
-- [ ] Search and filtering
-- [ ] Map integration
+- [x] Photo upload system (complete with MinIO integration)
+- [x] Review system with 40+ rating categories
+- [x] Trip planning with activity logging
+- [x] Analytics and insights API
+- [ ] LLM integration (AI recommendations)
+- [ ] Frontend UI components
+- [ ] Search and filtering UI
+- [ ] Map integration (Leaflet)
 
 ### Phase 1.5: Enhanced Personal
 - [ ] Advanced AI recommendations
